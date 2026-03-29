@@ -1,0 +1,26 @@
+{
+  "name": "deep-research",
+  "description": "Autonomous multi-source research agent. Searches 7 platforms in parallel with anti-spam scoring, self-correction, and cited synthesis.",
+  "version": "1.0.0",
+  "author": {
+    "name": "shayr1",
+    "url": "https://github.com/shayr1"
+  },
+  "repository": "https://github.com/shayr1/deep-research-skill",
+  "license": "MIT",
+  "keywords": [
+    "research",
+    "multi-source",
+    "web-search",
+    "reddit",
+    "hackernews",
+    "youtube",
+    "tiktok",
+    "instagram",
+    "x-twitter",
+    "synthesis",
+    "citations",
+    "anti-spam",
+    "autonomous-agent"
+  ]
+}
